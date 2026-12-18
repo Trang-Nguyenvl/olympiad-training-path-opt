@@ -1,0 +1,13 @@
+﻿problem_id,ten_bai,nguon,topic_code,difficulty,cf_rating,review_min,base_hours
+AR01,Tổng dãy con,[link bài trên VNOJ/Codeforces],AR,2,,15,0.8
+AR02,Đoạn con dài nhất,[link bài],AR,,1100,20,1.2
+AR03,Mảng cộng dồn 2 chiều,[link bài],AR,5,,25,1.8
+AR04,Hai con trỏ nâng cao,[link bài],AR,,1600,30,2.2
+SB01,Tìm kiếm nhị phân cơ bản,[link bài],SB,3,,20,1.0
+SB02,Chặt nhị phân kết quả,[link bài],SB,,1400,25,1.8
+SB03,Sắp xếp + tham lam,[link bài],SB,5,,25,2.0
+SB04,Nhị phân trên đáp án khó,[link bài],SB,,1900,35,2.8
+DP101,Cái túi 0/1,[link bài],DP1,4,,25,1.5
+DP102,Dãy con tăng dài nhất,[link bài],DP1,,1500,30,2.0
+DP103,QHĐ trên lưới,[link bài],DP1,6,,30,2.2
+DP104,QHĐ đoạn,[link bài],DP1,,2000,40,3.0
