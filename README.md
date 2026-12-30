@@ -7,6 +7,9 @@ Cần Python 3.10 trở lên (Windows, macOS, Linux đều được).
 
 (highspy là bộ giải HiGHS – miễn phí, không cần license.)
 
+## Chạy trên Google Colab
+Mở trực tiếp: https://colab.research.google.com/github/Trang-Nguyenvl/olympiad-training-path-opt/blob/main/G09_Toi_uu_lo_trinh_boi_duong_Olympic_Tin_hoc.ipynb
+
 ## 2. Chạy thử nhanh (~1 phút)
 
     cd src
@@ -35,7 +38,7 @@ Kết quả MILP có thể lệch nhẹ giữa các máy vì bộ giải dừng 
 - core.py – tiền xử lý (tuần sớm nhất ES, ZPD), hàm mục tiêu, verify() kiểm tra ràng buộc (2)–(10).
 - milp.py – mô hình MILP (1)–(12), cận LP, warm-start.
 - heur.py – Decode, Lookahead Greedy (Thuật toán 1), Simulated Annealing (Thuật toán 2).
-- data/real_7t/ – 6 tệp CSV của bộ Real-7T. results/ – kết quả đã chạy. figures/ – hình trong báo cáo.
+- data/small, data/medium, data/real_7t, data/large, data/xlarge – 6 tệp CSV của từng bộ trong 5 bộ thực nghiệm (sinh lại bằng: python export_csv.py). data/mau_doi_tuyen – mẫu để điền dữ liệu của đội tuyển. results/ – kết quả đã chạy. figures/ – hình trong báo cáo.
 
 ## 5. Dùng dữ liệu của nhóm
 Điền 6 tệp CSV theo mẫu data/mau_doi_tuyen/ (xem HUONG_DAN_DU_LIEU.md), rồi:
